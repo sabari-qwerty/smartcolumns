@@ -1,5 +1,7 @@
 # smartcolumns
 
+[![PyPI](https://img.shields.io/pypi/v/smartcolumns.svg)](https://pypi.org/project/smartcolumns/) [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
 Detect and normalize column names in messy CSV and Excel tables. It understands French, Arabic and English headers, for example `Nom_FR`, `Moy Bac` or `الاسم الكامل`.
 
 It has no dependencies and works on any list of column names, so you can use it with pandas, csv or openpyxl.
