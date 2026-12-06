@@ -1,1 +1,24 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
 
+[project]
+name = "smartcolumns"
+version = "0.1.0"
+description = "Detect and normalize column names in messy CSV and Excel tables (French, Arabic, English)."
+readme = "README.md"
+requires-python = ">=3.8"
+license = {text = "MIT"}
+authors = [{name = "vallomar"}]
+keywords = ["csv", "excel", "columns", "data-cleaning", "arabic", "french"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+]
+
+[project.urls]
+Homepage = "https://github.com/vallomar/smartcolumns"
+
+[tool.setuptools]
+packages = ["smartcolumns"]
