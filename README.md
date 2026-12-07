@@ -35,6 +35,37 @@ cols = detect_columns(df.columns)
 df = df.rename(columns={v: k for k, v in cols.items()})
 ```
 
+
+## Example
+
+Suppose your CSV file has messy column names:
+
+```python
+from smartcolumns import detect_columns, clean_col_name
+
+columns = [" Nom_FR ", "Moy Bac", "Decision!!!"]
+
+# Detect the meaning of each column
+result = detect_columns(columns)
+print(result)
+
+# Output:
+# {
+#     'name_fr': ' Nom_FR ',
+#     'score': 'Moy Bac',
+#     'decision': 'Decision!!!'
+# }
+
+# Clean individual column names
+cleaned = [clean_col_name(col) for col in columns]
+print(cleaned)
+
+# Output:
+# ['nom fr', 'moy bac', 'decision']
+```
+
+`detect_columns()` identifies what each column represents, while `clean_col_name()` removes unnecessary spaces and special characters.
+
 ## Canonical names
 
 `student_id`, `name_fr`, `name_ar`, `score`, `decision`, `wilaya_fr`, `wilaya_ar`, `school`, `series`, `birth_date`, `birth_place_fr`, `birth_place_ar`. The keyword lists are in `smartcolumns.COLUMN_PATTERNS`.
