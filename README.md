@@ -50,11 +50,13 @@ result = detect_columns(columns)
 print(result)
 
 # Output:
+#
 # {
 #     'name_fr': ' Nom_FR ',
 #     'score': 'Moy Bac',
 #     'decision': 'Decision!!!'
 # }
+#
 
 # Clean individual column names
 cleaned = [clean_col_name(col) for col in columns]
